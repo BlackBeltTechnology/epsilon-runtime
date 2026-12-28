@@ -124,7 +124,6 @@ flowchart TD
 | Workflow | Purpose |
 |----------|---------|
 | `bump-version.yml` | Bumps project version |
-| `build-dependabot.yml` | Builds Dependabot PRs |
 | `delete-old-draft-releases.yml` | Cleans up old draft releases |
 | `jira-description-to-pr.yml` | Copies JIRA ticket descriptions into PR bodies |
 | `sync-labels.yml` | Synchronizes GitHub labels |
