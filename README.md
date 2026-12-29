@@ -157,7 +157,7 @@ graph LR
         KARAF[Apache Karaf 4.4.7]
         POI[Apache POI]
         GUAVA[Guava 30.0]
-        LOMBOK[Lombok 1.18.34]
+        LOMBOK[Lombok 1.18.48]
     end
 
     subgraph epsilon-runtime
