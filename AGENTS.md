@@ -72,7 +72,7 @@ epsilon-runtime/
 - **Eclipse EMF 2.17.0** — Eclipse Modeling Framework for metamodel-based model handling
 - **Eclipse XSD 2.17.0** — XML Schema Definition support for XML model loading
 - **Apache Karaf 4.4.7** — OSGi container for runtime deployment
-- **Lombok 1.18.34** — Annotation-based code generation (`@Builder`, `@Getter`, `@Setter`, etc.)
+- **Lombok 1.18.48** — Annotation-based code generation (`@Builder`, `@Getter`, `@Setter`, etc.)
 - **Guava 30.0-jre** — Google core libraries (ImmutableList, etc.)
 - **Apache POI** — Excel spreadsheet reading (via Epsilon spreadsheet EMC)
 
@@ -80,7 +80,7 @@ epsilon-runtime/
 - **Maven 3.9.4+** with Maven wrapper (`./mvnw`)
 - **JUnit Jupiter 5.9.0** — Unit testing
 - **Maven Surefire 3.5.1** — Test execution
-- **JaCoCo 0.8.12** — Code coverage
+- **JaCoCo 0.8.16** — Code coverage
 - **SonarQube** — Code quality analysis (sonar.judo.technology, runs on develop branch)
 - **Apache Felix maven-bundle-plugin 5.1.8** — OSGi bundle packaging
 - **flatten-maven-plugin 1.3.0** — CI-friendly `${revision}` version resolution
