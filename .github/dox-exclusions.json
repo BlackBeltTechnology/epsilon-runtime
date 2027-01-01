@@ -1,0 +1,14 @@
+[
+  {
+    "path": "epsilon-runtime-execution/src/main/resources/org/eclipse/epsilon/egl/config",
+    "reason": "Third-party files, not maintained here"
+  },
+  {
+    "path": "epsilon-runtime-execution/src/test/epsilon",
+    "reason": "Test data: input or expected output that tests read or compare"
+  },
+  {
+    "path": "epsilon-runtime-execution/src/test/resources",
+    "reason": "Test data: input or expected output that tests read or compare"
+  }
+]
