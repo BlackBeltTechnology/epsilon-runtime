@@ -4,7 +4,7 @@ Program contexts for each Epsilon language: ECL, EGL, EGX, EML, EOL, ETL, EVL an
 
 | File | Purpose |
 | --- | --- |
-| `EclExecutionContext.java` | ECL context. Its constructor uses a passed-in `EclModule`, else a plain `EclModule`; the `disableEpsilonParallel` property and `parallel` flag pick no other class. The parallel module is commented out with a `TODO` (JNG-3096). |
+| `EclExecutionContext.java` | ECL context. Its constructor uses a passed-in `EclModule`, else a plain `EclModule`; the `disableEpsilonParallel` property and `parallel` flag pick no other class. The `disableEpsilonParallel` branch has a `TODO` (JNG-3096); the parallel module is commented out as "Not supported yet". |
 | `EglExecutionContext.java` | EGL context. Its constructor loads `DefaultConfig.xml` as the content-type repository and wraps failures in `RuntimeException`, spelled "repositoty". Constants `ARTIFACT_ROOT`, `CONTENTTYPE_REPOSITORY`, `DEFAULT_CONFIG_XML`. |
 | `EgxExecutionContext.java` | EGX context, extends `EglExecutionContext` with the same constructor arguments. |
 | `EmlExecutionContext.java` | EML context, extends `EtlExecutionContext`. Constructor takes `useMatchTrace` and `exportTransformationTrace`. |
